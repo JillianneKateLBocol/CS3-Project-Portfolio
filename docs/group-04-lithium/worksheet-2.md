@@ -48,14 +48,14 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | Dormer | | |
-| 2 | Dormer | | |
-| 3 | Order | | |
-| 4 | Order Iteam | | |
-| 5 | Dormer | | |
-| 6 | Canteen Staff | | |
-| 7 | Order | | |
-| 8 | Canteen Staff | | |
+| 1 | Dormer | Browses / Selects | Menu Item |
+| 2 | Dormer | Creates / Submits | Order |
+| 3 | Order | contains | Order Item |
+| 4 | Order Iteam | references | Menu Item |
+| 5 | Dormer | submits | Digital payment |
+| 6 | Canteen Staff | confims / processes | Order |
+| 7 | Order | triggers | Notification |
+| 8 | Canteen Staff | schedules / completes | Lobby delivery |
 
 ---
 
