@@ -42,9 +42,9 @@ Your diagram should include:
 |               | selected by a dormer.   | the dormers and   |
 |               |                         | keep track of     |
 |               |                         | their status.     |
-|   Menu Item   | The food and drink      |
-|               | options shown in the    |
-|               | menu.                   |
+|   Menu Item   | The food and drink      | To keep track of  |
+|               | options shown in the    | an item's         |
+|               | menu.                   | availability.     |
 
 #### B. Explain Your Relationships
 
