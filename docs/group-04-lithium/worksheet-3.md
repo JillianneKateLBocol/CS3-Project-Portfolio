@@ -23,13 +23,14 @@ Your diagram should include:
 
 |     Class     | What does it represent? | Why is it needed? |
 |---------------|-------------------------|-------------------|
-|     Dormer    | A person, who is a      |
-|               | dormitory resident,     |
-|               | that orders from the    |
-|               | menu, pays for it       |
-|               | digitally, and claims   |
-|               | the order from the      |
-|               | dorm lobby.             |
+|     Dormer    | A person, who is a      | For the dormer to |
+|               | dormitory resident,     | make his/her      |
+|               | that orders from the    | order and the     |
+|               | menu, pays for it       | program can show  |
+|               | digitally, and claims   | if it has been    |
+|               | the order from the      | paid for and      |
+|               | dorm lobby.             | store the order   |
+|               |                         | in the program.   |
 | Canteen Staff | The person, who works   |
 |               | within the canteen,     |
 |               | confirms the dormer's   |
