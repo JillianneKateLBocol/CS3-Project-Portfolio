@@ -31,12 +31,13 @@ Your diagram should include:
 |               | the order from the      | paid for and      |
 |               | dorm lobby.             | store the order   |
 |               |                         | in the program.   |
-| Canteen Staff | The person, who works   |
-|               | within the canteen,     |
-|               | confirms the dormer's   |
-|               | order, prepares it, and |
-|               | delivers it.            |
-|     Order     | A list of foods and     |
+| Canteen Staff | The person, who works   | For the canteen   |
+|               | within the canteen,     | staff to keep     |
+|               | confirms the dormer's   | track of the      |
+|               | order, prepares it, and | orders and to     |
+|               | delivers it.            | update status of  |
+|               |                         | the orders.       |
+|     Order     | A list of foods and     | 
 |               | drinks that was         |
 |               | selected by a dormer.   |
 |   Menu Item   | The food and drink      |
