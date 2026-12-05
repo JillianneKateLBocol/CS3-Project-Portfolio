@@ -21,11 +21,12 @@ Your diagram should include:
 
 #### A. Explain Your Classes
 
-| Class | What does it represent? | Why is it needed? |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|     Class     | What does it represent? | Why is it needed? |
+|---------------|-------------------------|-------------------|
+|     Dormer    |                         |                   |
+| Canteen Staff |                         |                   |
+|     Order     |                         |                   |
+|   Menu Item   |                         |                   |
 
 #### B. Explain Your Relationships
 
