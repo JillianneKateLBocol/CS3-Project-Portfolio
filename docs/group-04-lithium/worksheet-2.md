@@ -203,10 +203,10 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
+| 1 |Dormer|Association|Order|Dormer places, pays, and claims and order|
+| 2 |Canteen Staff |Association|Order|Canteen staff confirms and delivers the order|
+| 3 |Order|Aggregation|Menu Item|An order is a group of menu items, but the items are still independent|
+| 4 |Dormer|Association|Menu Item|Dormers select menu items for their order|
 | 5 | | | | |
 | 6 | | | | |
 
