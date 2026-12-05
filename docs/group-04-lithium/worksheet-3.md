@@ -56,4 +56,5 @@ Your diagram should include:
 
 #### C. Overall Design Explanation
 
-Explain briefly how your classes work together in your proposed system.
+In the proposed system, a Dormer selects available Menu Items, places an order, and pays for it to generate an Order.Canteen Staff checks the stock of the Menu Items to confirm the order and updates the Order's status as it is prepared. Once the order is delivered to the dorm lobby, the Canteen Staff sends a notification so the Dormer can claim their Order.
+
