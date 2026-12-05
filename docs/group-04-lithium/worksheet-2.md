@@ -67,10 +67,10 @@ Not every object needs to become a class. Choose only the objects that are impor
 
 | No. | Class | What does it represent? |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
+| 1 | Dormer | A person, who is a dormitory resident, that orders from the menu, pays for it digitally, and claims the order from the dorm lobby. |
+| 2 | Canteen Staff | The person, who works within the canteen, confirms the dormer's order, prepares the order, and delivers the order. |
+| 3 | Order | A list of foods and drinks that was selected by a dormer. |
+| 4 | Menu Item | The food and drink options shown in the menu. |
 | 5 | | |
 
 ---
@@ -81,17 +81,74 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** 
+Dormer
 
 **Purpose:**  
-__________________________________________________
+For the dormer to make his/her order and the program can show if it has been paid for and store the order in the program.
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
+| Name | The name of the dormer. |
+| Student ID | The student ID number of the dormer. |
+| Order | A list of food and drinks that the dormer selected. |
+| | |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| Place_Order | Selects a food or drink from the list of menu items. |
+| Pay | Pays for the order. |
+| Claimed_Order | Confirms if a dormer has claimed his/her order.|
+| | |
+
+---
+
+### Class No. 2
+
+**Class Name:** 
+Canteen Staff
+
+**Purpose:**  
+For the canteen staff to keep track of the orders and to update status of the orders.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| Name | Name of the canteen staff.|
+| List_Orders | The list of orders from the dormers. |
 | | |
 | | |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| Confirm_Order | Confirm a order that can be made |
+| Update_StatusOrder | Update the status of an order so that the dormer can be updated. |
+| Deliver_Orders | Send a notification to the dormer to update that their orders are ready to claim. |
+| | |
+
+---
+
+### Class No. 3
+
+**Class Name:** 
+Order
+
+**Purpose:**  
+To organize the orders made by the dormers and keep track of their status.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| Status | To keep track if the order is being prepared, is already prepared, or has been delivered. |
+| Order_number | Number used to identify orders.|
 | | |
 | | |
 
@@ -106,19 +163,20 @@ __________________________________________________
 
 ---
 
-### Class No. 2
+### Class No. 4
 
-**Class Name:** __________________________________
+**Class Name:** 
+Menu Item
 
 **Purpose:**  
-__________________________________________________
+To keep track of an item's availability.
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
+| Name | The name of the food or drink. |
+| Stock | How much of the item is available. |
 | | |
 | | |
 
