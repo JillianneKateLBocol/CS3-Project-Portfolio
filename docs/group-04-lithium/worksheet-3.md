@@ -31,16 +31,16 @@ Your diagram should include:
 |               | the order from the      |
 |               | dorm lobby.             |
 | Canteen Staff | The person, who works   |
-                  within the canteen,     |
-                  confirms the dormer's   |
-                  order, prepares it, and |
-                  delivers it.            |
-|     Order     | A list of foods and 
-                  drinks that was 
-                  selected by a dormer.
-|   Menu Item   | The food and drink 
-                  options shown in the 
-                  menu.
+|               | within the canteen,     |
+|               | confirms the dormer's   |
+|               | order, prepares it, and |
+|               | delivers it.            |
+|     Order     | A list of foods and     |
+|               | drinks that was         |
+|               | selected by a dormer.   |
+|   Menu Item   | The food and drink      |
+|               | options shown in the    |
+|               | menu.                   |
 
 #### B. Explain Your Relationships
 
