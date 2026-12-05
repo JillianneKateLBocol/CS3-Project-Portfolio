@@ -15,7 +15,7 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | Dromer | A dormitory resident who browses the menu, places food or drink orders, pays digitally, and claims food at the dorm lobby. |
+| 1 | Dormer | A dormitory resident who browses the menu, places food or drink orders, pays digitally, and claims food at the dorm lobby. |
 | 2 | Canteen Staff | A canteen worker who reviews incoming orders, confirms orders, prepares the food, and delivers the food to the dorm lobby. |
 | 3 | Menu Item | A food or drink option shown on the site with details like name, price, and availability. |
 | 4 | Order | A record of the food and drink items chosen by the dormer for the weekend, along with its status and delivery details. |
@@ -51,7 +51,7 @@ Determine how your identified objects interact with one another.
 | 1 | Dormer | Browses / Selects | Menu Item |
 | 2 | Dormer | Creates / Submits | Order |
 | 3 | Order | contains | Order Item |
-| 4 | Order Iteam | references | Menu Item |
+| 4 | Order Item | references | Menu Item |
 | 5 | Dormer | submits | Digital payment |
 | 6 | Canteen Staff | confims / processes | Order |
 | 7 | Order | triggers | Notification |
