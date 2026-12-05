@@ -37,9 +37,11 @@ Your diagram should include:
 |               | order, prepares it, and | orders and to     |
 |               | delivers it.            | update status of  |
 |               |                         | the orders.       |
-|     Order     | A list of foods and     | 
-|               | drinks that was         |
-|               | selected by a dormer.   |
+|     Order     | A list of foods and     | To organize the   |
+|               | drinks that was         | orders made by    |
+|               | selected by a dormer.   | the dormers and   |
+|               |                         | keep track of     |
+|               |                         | their status.     |
 |   Menu Item   | The food and drink      |
 |               | options shown in the    |
 |               | menu.                   |
