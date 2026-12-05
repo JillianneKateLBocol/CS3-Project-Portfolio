@@ -23,10 +23,24 @@ Your diagram should include:
 
 |     Class     | What does it represent? | Why is it needed? |
 |---------------|-------------------------|-------------------|
-|     Dormer    |                         |                   |
-| Canteen Staff |                         |                   |
-|     Order     |                         |                   |
-|   Menu Item   |                         |                   |
+|     Dormer    | A person, who is a      |
+|               | dormitory resident,     |
+|               | that orders from the    |
+|               | menu, pays for it       |
+|               | digitally, and claims   |
+|               | the order from the      |
+|               | dorm lobby.             |
+| Canteen Staff | The person, who works   |
+                  within the canteen,     |
+                  confirms the dormer's   |
+                  order, prepares it, and |
+                  delivers it.            |
+|     Order     | A list of foods and 
+                  drinks that was 
+                  selected by a dormer.
+|   Menu Item   | The food and drink 
+                  options shown in the 
+                  menu.
 
 #### B. Explain Your Relationships
 
