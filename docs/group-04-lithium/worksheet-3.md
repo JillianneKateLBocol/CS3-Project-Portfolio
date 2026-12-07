@@ -50,10 +50,10 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-| `Dormer` — `Order` (1 to many / `1..*`) | A Dormer places and digitally pays for one or more Orders, while each Order belongs to a single Dormer. |
-| `Order` — `Menu Item` (many to many / `*..*`) | An Order includes one or more Menu Items (foods and drinks), and each Menu Item can appear in multiple Orders over time. |
-| `Canteen Staff` — `Order` (1 to many / `1..*`) | Canteen Staff confirms Orders, checks Menu Item stock, updates Order status during preparation and delivery to the dorm lobby, and notifies the Dormer. |
-| `Canteen Staff` — `Menu Item` (1 to many / `1..*`) | Canteen Staff checks and manages the stock and availability of Menu Items when confirming and preparing Orders. |
+| Dormer — Order (1 to many / 1..*) | A Dormer places and digitally pays for one or more Orders, while each Order belongs to a single Dormer. |
+| Order — Menu Item (many to many / *..*) | An Order includes one or more Menu Items (foods and drinks), and each Menu Item can appear in multiple Orders over time. |
+| Canteen Staff — Order (1 to many / 1..*) | Canteen Staff confirms Orders, checks Menu Item stock, updates Order status during preparation and delivery to the dorm lobby, and notifies the Dormer. |
+| Canteen Staff — Menu Item (1 to many / 1..*) | Canteen Staff checks and manages the stock and availability of Menu Items when confirming and preparing Orders. |
 
 #### C. Overall Design Explanation
 
