@@ -156,11 +156,11 @@ To organize the orders made by the dormers and keep track of their status.
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
-
+| `update_status()` | Changes the current status of the order (e.g., from "being prepared" to "already prepared" or "delivered"). |
+| `get_status()` | Returns or displays the current preparation/delivery status of the order. |
+| `get_order_number()` | Retrieves the unique identification number assigned to the order. |
+| `display_order_details()` | Outputs a summary of the order, including its `Order_number` and current `Status`. |
+| `cancel_order()` | Marks the order as canceled if it has not yet been delivered. |
 ---
 
 ### Class No. 4
