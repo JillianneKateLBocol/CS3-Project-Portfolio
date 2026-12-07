@@ -50,9 +50,9 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+|   |   |
+|   |   |
+|   |   |
 
 #### C. Overall Design Explanation
 
